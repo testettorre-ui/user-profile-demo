@@ -55,7 +55,7 @@ public class UserController {
         return "Kullanici guncellendi";
     }
 
-    @GetMapping("/create/{username}/{email}")
+    @GetMapping("/create/{username}/{email}/{password}")
     public String createUser(
             @PathVariable String username,
             @PathVariable String email,
